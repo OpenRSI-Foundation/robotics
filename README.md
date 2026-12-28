@@ -1,7 +1,7 @@
 # OpenRSI Robotics
 
-[Open the dashboard](https://openrsi.foundation/robotics/) · [Source](https://github.com/OpenRSI-Foundation/OpenRSI-Robotics-Dashboard) · [Protocols](https://github.com/OpenRSI-Foundation/OpenRSI-Robotics-Dashboard/blob/d39a4e05b9eed0d845884cd4ead10c1a732ce011/PROTOCOLS.md) · [Media credits and licenses](https://github.com/OpenRSI-Foundation/OpenRSI-Robotics-Dashboard/blob/d39a4e05b9eed0d845884cd4ead10c1a732ce011/SOURCES.md)
+[Open the dashboard](https://openrsi.foundation/robotics/) · [Source](https://github.com/OpenRSI-Foundation/OpenRSI-Robotics-Dashboard) · [Protocols](https://github.com/OpenRSI-Foundation/OpenRSI-Robotics-Dashboard/blob/7339271809eab527bbb10b2ce2a28d8926205e45/PROTOCOLS.md) · [Media credits and licenses](https://github.com/OpenRSI-Foundation/OpenRSI-Robotics-Dashboard/blob/7339271809eab527bbb10b2ce2a28d8926205e45/SOURCES.md)
 
 This is the static GitHub Pages distribution of the noncommercial research preview. The results are historical. Each recording and adaptation retains the original terms, including CC BY-NC-SA 4.0 for the AgiBot assets and CC BY-NC 4.0 for SharpaDex. See the linked credits and the [notices](credits/) for details.
 
-Built from [d39a4e05](https://github.com/OpenRSI-Foundation/OpenRSI-Robotics-Dashboard/commit/d39a4e05b9eed0d845884cd4ead10c1a732ce011).
+Built from [73392718](https://github.com/OpenRSI-Foundation/OpenRSI-Robotics-Dashboard/commit/7339271809eab527bbb10b2ce2a28d8926205e45).
