@@ -1,0 +1,34 @@
+FR3 arm: MuJoCo Menagerie franka_fr3 (Apache 2.0, see LICENSE.fr3), via RobotControlStack/robot-control-stack 488742a783bac8070e3fb0f0de4e62548495cd89, assets/robots/fr3/fr3.xml. Adapted to a dual kinetic chain with simplified pads and contact-only geometry.
+
+Software License Agreement (BSD License)
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+ * Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+ * Redistributions in binary form must reproduce the above
+   copyright notice, this list of conditions and the following
+   disclaimer in the documentation and/or other materials provided
+   with the distribution.
+ * Neither the name of Willow Garage, Inc. nor the names of its
+   contributors may be used to endorse or promote products derived
+   from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+
+Includes the eight unmodified franka_fr3/assets/link0.stl through link7.stl collision meshes from Google DeepMind MuJoCo Menagerie under LICENSE.fr3. The private fixture enables link, pad and table collisions.
+
+Maze fixture adapted from RobotControlStack/duobench e57e72cb68dcbf8525e99571001517467584cb79, assets/objects/ball_maze/maze_simple_2.xml (Apache-2.0). Simplified primitive collisions, modified inertias and target.
